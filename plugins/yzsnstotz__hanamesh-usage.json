@@ -3,7 +3,7 @@
   "name": "HanaMesh Usage",
   "repository": "https://github.com/yzsnstotz/hanamesh-usage",
   "npm": "@hanamesh/usage",
-  "version": "0.3.0-rc.20",
+  "version": "0.4.0",
   "channels": [
     "dsh",
     "hanamesh-client"
@@ -22,9 +22,9 @@
   "sourceUrl": "https://github.com/yzsnstotz/hanamesh-usage#readme",
   "status": "listed",
   "review": {
-    "reviewedAt": "2026-11-22T00:03:29Z",
+    "reviewedAt": "2026-12-04T00:15:14Z",
     "rulesVersion": "2",
     "label": "source-verified",
-    "notes": "precedents: none"
+    "notes": "rules hit: none; precedents: none"
   }
 }
