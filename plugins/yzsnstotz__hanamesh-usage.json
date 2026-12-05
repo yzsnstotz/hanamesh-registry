@@ -3,7 +3,7 @@
   "name": "HanaMesh Usage",
   "repository": "https://github.com/yzsnstotz/hanamesh-usage",
   "npm": "@hanamesh/usage",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "channels": [
     "dsh",
     "hanamesh-client"
