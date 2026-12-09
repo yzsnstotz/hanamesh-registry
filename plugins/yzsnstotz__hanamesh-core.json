@@ -3,7 +3,7 @@
   "name": "HanaMesh Core",
   "repository": "https://github.com/yzsnstotz/hanamesh-core",
   "npm": "@hanamesh/core",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "channels": [
     "dsh",
     "hanamesh-client"
