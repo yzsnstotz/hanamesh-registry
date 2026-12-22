@@ -2,7 +2,7 @@
   "id": "@ai-workbench/workbench-toolbridge",
   "name": "AI Workbench Toolbridge",
   "npm": "@ai-workbench/workbench-toolbridge",
-  "version": "0.7.5",
+  "version": "0.8.1",
   "channels": [
     "dsh",
     "hanamesh-client"
