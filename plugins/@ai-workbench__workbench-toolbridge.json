@@ -2,7 +2,7 @@
   "id": "@ai-workbench/workbench-toolbridge",
   "name": "AI Workbench Toolbridge",
   "npm": "@ai-workbench/workbench-toolbridge",
-  "version": "0.7.5",
+  "version": "0.8.1",
   "channels": [
     "dsh",
     "hanamesh-client"
@@ -18,7 +18,7 @@
   "sourceUrl": "https://www.npmjs.com/package/@ai-workbench/workbench-toolbridge",
   "status": "listed",
   "review": {
-    "reviewedAt": "2026-12-22T00:01:36Z",
+    "reviewedAt": "2026-12-23T00:01:42Z",
     "rulesVersion": "2",
     "label": "unverified",
     "notes": "R5 — no repository declared; precedents: none"
